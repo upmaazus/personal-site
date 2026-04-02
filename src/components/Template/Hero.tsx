@@ -11,35 +11,35 @@ export default function Hero() {
         </div>
 
         <h1 className="hero-title">
-          <span className="hero-name">Michael D&apos;Angelo</span>
+          <span className="hero-name">Maaz Yousuf</span>
         </h1>
 
         <p className="hero-tagline">
-          Member of the Technical Staff at{' '}
-          <a href="https://openai.com" className="hero-highlight">
-            OpenAI
-          </a>
-          , where I work on{' '}
-          <a href="https://promptfoo.dev" className="hero-highlight">
-            Promptfoo
-          </a>{' '}
-          and agent security.
+          <strong>AI &amp; Automation Engineer</strong> |{' '}
+          <strong>Full-Stack Developer</strong>
           <br />
-          Previously co-founded, scaled, and sold Promptfoo to OpenAI.
+          Building production-ready AI agents, RAG systems &amp; SaaS solutions
+          for global clients.
         </p>
 
         <div className="hero-chips">
-          <span className="hero-chip">YC Alum</span>
-          <span className="hero-chip">Stanford ICME</span>
-          <span className="hero-chip">Co-founded Arthena & Matroid</span>
+          <span className="hero-chip">ICPC Gold Medalist</span>
+          <span className="hero-chip">8+ Years Experience</span>
+          <span className="hero-chip">$1M+ AI Venture</span>
+          <span className="hero-chip">Google Certified</span>
         </div>
 
         <div className="hero-cta">
-          <Link href="/about" className="button button-primary">
-            About Me
-          </Link>
-          <Link href="/resume" className="button button-secondary">
-            View Resume
+          <a
+            href="https://www.upwork.com/freelancers/~01c4fbb1c881914374"
+            className="button button-primary"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Hire Me on Upwork
+          </a>
+          <Link href="/contact" className="button button-secondary">
+            Book a Free Strategy Call
           </Link>
         </div>
       </div>

@@ -8,7 +8,8 @@ import { createPageMetadata } from '@/lib/metadata';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Stats',
-  description: "Some statistics about Michael D'Angelo and mldangelo.com",
+  description:
+    'Key numbers and statistics about Maaz Yousuf - projects, experience, and expertise.',
   path: '/stats/',
 });
 
@@ -18,7 +19,7 @@ export default function StatsPage() {
       <section className="stats-page">
         <header className="stats-header">
           <h1 className="stats-title">Stats</h1>
-          <p className="stats-subtitle">Some fun numbers</p>
+          <p className="stats-subtitle">Key numbers at a glance</p>
         </header>
         <div className="stats-content">
           <section>
@@ -26,7 +27,7 @@ export default function StatsPage() {
             <Personal />
           </section>
           <section>
-            <h2 className="stats-section-title">This site</h2>
+            <h2 className="stats-section-title">Expertise</h2>
             <Site />
           </section>
         </div>

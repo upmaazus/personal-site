@@ -8,7 +8,7 @@ import { createPageMetadata } from '@/lib/metadata';
 export const metadata: Metadata = createPageMetadata({
   title: 'About',
   description:
-    "Learn about Michael D'Angelo - Member of the Technical Staff at OpenAI and builder across AI, security, and infrastructure.",
+    'Learn about Maaz Yousuf - AI & Automation Engineer and Full-Stack Developer with 8+ years building AI agents, RAG systems, and SaaS solutions for global clients.',
   path: '/about/',
 });
 

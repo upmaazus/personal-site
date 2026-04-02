@@ -12,14 +12,70 @@ export interface Category {
 }
 
 const skills: Skill[] = [
+  // AI & LLM
+  {
+    title: 'OpenAI / GPT',
+    competency: 5,
+    category: ['AI & Machine Learning'],
+  },
+  {
+    title: 'LangChain',
+    competency: 5,
+    category: ['AI & Machine Learning'],
+  },
+  {
+    title: 'RAG Systems',
+    competency: 5,
+    category: ['AI & Machine Learning'],
+  },
+  {
+    title: 'AI Agents',
+    competency: 5,
+    category: ['AI & Machine Learning'],
+  },
+  {
+    title: 'Claude / Gemini',
+    competency: 4,
+    category: ['AI & Machine Learning'],
+  },
+  {
+    title: 'NLP',
+    competency: 4,
+    category: ['AI & Machine Learning'],
+  },
+  {
+    title: 'TensorFlow',
+    competency: 4,
+    category: ['AI & Machine Learning'],
+  },
+  {
+    title: 'PyTorch',
+    competency: 4,
+    category: ['AI & Machine Learning'],
+  },
+  {
+    title: 'Hugging Face',
+    competency: 4,
+    category: ['AI & Machine Learning'],
+  },
+  {
+    title: 'n8n Automation',
+    competency: 4,
+    category: ['AI & Machine Learning', 'DevOps & Cloud'],
+  },
   // Languages
   {
     title: 'Python',
     competency: 5,
-    category: ['Languages', 'ML Engineering'],
+    category: ['Languages', 'AI & Machine Learning'],
   },
   {
     title: 'TypeScript',
+    competency: 5,
+    category: ['Languages', 'Web Development'],
+  },
+  {
+    title: 'JavaScript',
     competency: 5,
     category: ['Languages', 'Web Development'],
   },
@@ -28,53 +84,28 @@ const skills: Skill[] = [
     competency: 4,
     category: ['Languages', 'Databases'],
   },
-  // AI & LLM
+  // Frontend
   {
-    title: 'AI Agents',
+    title: 'Next.js',
     competency: 5,
-    category: ['ML Engineering'],
+    category: ['Web Development'],
   },
   {
-    title: 'LLM Evaluation',
+    title: 'React.js',
     competency: 5,
-    category: ['ML Engineering'],
+    category: ['Web Development'],
   },
   {
-    title: 'AI Red-teaming',
-    competency: 5,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'LLM APIs',
-    competency: 5,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'RAG',
+    title: 'Vue.js',
     competency: 4,
-    category: ['ML Engineering'],
+    category: ['Web Development'],
   },
   {
-    title: 'Prompt Engineering',
-    competency: 4,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'Vector Databases',
-    competency: 4,
-    category: ['ML Engineering', 'Databases'],
-  },
-  {
-    title: 'PyTorch',
-    competency: 4,
-    category: ['ML Engineering'],
-  },
-  {
-    title: 'Pandas',
+    title: 'Tailwind CSS',
     competency: 5,
-    category: ['ML Engineering', 'Data Engineering'],
+    category: ['Web Development'],
   },
-  // Web Development
+  // Backend
   {
     title: 'Node.js',
     competency: 5,
@@ -82,45 +113,85 @@ const skills: Skill[] = [
   },
   {
     title: 'FastAPI',
+    competency: 5,
+    category: ['Web Development'],
+  },
+  {
+    title: 'Django',
     competency: 4,
     category: ['Web Development'],
   },
   {
-    title: 'Next.js',
+    title: 'NestJS',
+    competency: 4,
+    category: ['Web Development'],
+  },
+  {
+    title: 'Express.js',
+    competency: 4,
+    category: ['Web Development'],
+  },
+  {
+    title: 'GraphQL',
+    competency: 4,
+    category: ['Web Development'],
+  },
+  {
+    title: 'Laravel',
     competency: 3,
     category: ['Web Development'],
   },
   // Databases
   {
     title: 'PostgreSQL',
+    competency: 5,
+    category: ['Databases'],
+  },
+  {
+    title: 'MongoDB',
     competency: 4,
     category: ['Databases'],
+  },
+  {
+    title: 'MySQL',
+    competency: 4,
+    category: ['Databases'],
+  },
+  {
+    title: 'Pinecone',
+    competency: 4,
+    category: ['Databases', 'AI & Machine Learning'],
   },
   {
     title: 'Redis',
     competency: 3,
     category: ['Databases'],
   },
-  // Infrastructure
+  // DevOps & Cloud
   {
     title: 'AWS',
-    competency: 4,
-    category: ['Infrastructure'],
+    competency: 5,
+    category: ['DevOps & Cloud'],
   },
   {
     title: 'Docker',
-    competency: 4,
-    category: ['Infrastructure'],
+    competency: 5,
+    category: ['DevOps & Cloud'],
   },
   {
     title: 'Kubernetes',
-    competency: 3,
-    category: ['Infrastructure'],
+    competency: 4,
+    category: ['DevOps & Cloud'],
   },
   {
-    title: 'Observability',
+    title: 'Firebase',
     competency: 4,
-    category: ['Infrastructure', 'ML Engineering'],
+    category: ['DevOps & Cloud'],
+  },
+  {
+    title: 'Nginx',
+    competency: 3,
+    category: ['DevOps & Cloud'],
   },
 ].map((skill) => ({ ...skill, category: skill.category.sort() }));
 
@@ -128,18 +199,14 @@ const skills: Skill[] = [
  * Category colors with pre-computed text contrast.
  * Uses CSS custom properties defined in tailwind.css for runtime styling,
  * with textColor pre-computed from the hex values for accessibility.
- *
- * Hex values from tailwind.css @theme block:
- * --color-skill-1: #6968b3, --color-skill-2: #37b1f5, --color-skill-3: #40494e
- * --color-skill-4: #515dd4, --color-skill-5: #e47272, --color-skill-6: #cc7b94
  */
 const CATEGORY_COLORS: { color: string; textColor: 'dark' | 'light' }[] = [
-  { color: 'var(--color-skill-1)', textColor: 'light' }, // #6968b3 - dark bg
-  { color: 'var(--color-skill-2)', textColor: 'dark' }, // #37b1f5 - light bg
-  { color: 'var(--color-skill-3)', textColor: 'light' }, // #40494e - dark bg
-  { color: 'var(--color-skill-4)', textColor: 'light' }, // #515dd4 - dark bg
-  { color: 'var(--color-skill-5)', textColor: 'dark' }, // #e47272 - light bg
-  { color: 'var(--color-skill-6)', textColor: 'dark' }, // #cc7b94 - light bg
+  { color: 'var(--color-skill-1)', textColor: 'light' },
+  { color: 'var(--color-skill-2)', textColor: 'dark' },
+  { color: 'var(--color-skill-3)', textColor: 'light' },
+  { color: 'var(--color-skill-4)', textColor: 'light' },
+  { color: 'var(--color-skill-5)', textColor: 'dark' },
+  { color: 'var(--color-skill-6)', textColor: 'dark' },
 ];
 
 // Fallback colors for categories beyond the predefined set (with pre-computed contrast)

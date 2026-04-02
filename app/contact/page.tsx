@@ -8,7 +8,8 @@ import { createPageMetadata } from '@/lib/metadata';
 
 export const metadata: Metadata = createPageMetadata({
   title: 'Contact',
-  description: "Contact Michael D'Angelo via email @ hi@mldangelo.com",
+  description:
+    'Get in touch with Maaz Yousuf for AI development, full-stack projects, automation, and consulting. Available on Upwork or via email at upmaazus@gmail.com.',
   path: '/contact/',
 });
 
@@ -21,9 +22,14 @@ export default function ContactPage() {
         </header>
 
         <div className="contact-content">
+          <p className="text-center text-[var(--color-fg-light)] mb-6">
+            Have a project in mind? Book a free 15-minute AI strategy audit or
+            send me a message.
+          </p>
+
           <div className="contact-email-block">
             <EmailLink />
-            <p className="contact-hint">Usually respond within 24 hours</p>
+            <p className="contact-hint">Usually respond within a few hours</p>
           </div>
 
           <div className="contact-divider">

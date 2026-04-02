@@ -3,9 +3,9 @@
  */
 
 // Site configuration
-export const SITE_URL = 'https://mldangelo.com';
-export const AUTHOR_NAME = "Michael D'Angelo";
-export const TWITTER_HANDLE = '@dangelosaurus';
+export const SITE_URL = 'https://maazyousuf.dev';
+export const AUTHOR_NAME = 'Maaz Yousuf';
+export const TWITTER_HANDLE = '@maazyousuf';
 
 // Image dimension constants
 export const AVATAR_SIZE = {

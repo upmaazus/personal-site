@@ -27,23 +27,37 @@ const raleway = Raleway({
 });
 
 const siteDescription =
-  'Member of the Technical Staff at OpenAI, working on Promptfoo and agent security. Previously co-founded Promptfoo, Arthena, and Matroid, and led engineering at Smile ID.';
+  'AI & Automation Engineer and Full-Stack Developer with 8+ years of experience. Building production-ready AI agents, RAG systems, chatbots, and SaaS solutions. ICPC Gold Medalist. Houston, TX.';
 
 export const metadata: Metadata = {
   title: {
-    default: AUTHOR_NAME,
+    default: `${AUTHOR_NAME} | AI & Automation Engineer | Full-Stack Developer`,
     template: `%s | ${AUTHOR_NAME}`,
   },
   description: siteDescription,
   keywords: [
     AUTHOR_NAME,
+    'AI Engineer',
+    'Full-Stack Developer',
+    'Python Developer',
+    'AI Agents',
+    'RAG Systems',
+    'LangChain',
     'OpenAI',
-    'Promptfoo',
-    'agent security',
-    'LLM security',
-    'machine learning',
-    'startup founder',
-    'YC',
+    'SaaS Development',
+    'Chatbot Development',
+    'Automation',
+    'Next.js',
+    'React',
+    'FastAPI',
+    'Houston Texas',
+    'Upwork Freelancer',
+    'ICPC Gold Medalist',
+    'LLM Integration',
+    'Machine Learning',
+    'NLP',
+    'Web Scraping',
+    'n8n Automation',
   ],
   authors: [{ name: AUTHOR_NAME }],
   creator: AUTHOR_NAME,
@@ -53,7 +67,7 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: SITE_URL,
     siteName: AUTHOR_NAME,
-    title: AUTHOR_NAME,
+    title: `${AUTHOR_NAME} | AI & Automation Engineer | Full-Stack Developer`,
     description: siteDescription,
     images: [
       {
@@ -68,7 +82,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: TWITTER_HANDLE,
     creator: TWITTER_HANDLE,
-    title: AUTHOR_NAME,
+    title: `${AUTHOR_NAME} | AI & Automation Engineer`,
     description: siteDescription,
     images: ['/images/me.jpg'],
   },

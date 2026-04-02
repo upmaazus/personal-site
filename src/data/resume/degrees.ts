@@ -7,16 +7,16 @@ export interface Degree {
 
 const degrees: Degree[] = [
   {
-    school: 'Stanford University',
-    degree: 'M.S. Computational and Mathematical Engineering (ICME)',
-    link: 'https://stanford.edu',
-    year: 2016,
+    school: 'Google',
+    degree: 'Google Data Analytics Professional Certificate',
+    link: 'https://grow.google/certificates/data-analytics/',
+    year: 2023,
   },
   {
-    school: 'University at Buffalo',
-    degree: 'B.S. Electrical Engineering, Computer Engineering',
-    link: 'https://buffalo.edu',
-    year: 2012,
+    school: 'University (Computer Science)',
+    degree: 'B.S. Computer Science',
+    link: '#',
+    year: 2018,
   },
 ];
 

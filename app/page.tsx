@@ -6,7 +6,7 @@ import PageWrapper from '@/components/Template/PageWrapper';
 
 export const metadata: Metadata = {
   description:
-    'Member of the Technical Staff at OpenAI, working on Promptfoo and agent security. Previously co-founded Promptfoo, Arthena, and Matroid, and led engineering at Smile ID.',
+    'AI & Automation Engineer and Full-Stack Developer with 8+ years of experience. Building production-ready AI agents, RAG systems, chatbots, and SaaS solutions. ICPC Gold Medalist. Houston, TX.',
 };
 
 export default function HomePage() {

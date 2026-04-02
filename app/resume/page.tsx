@@ -16,7 +16,7 @@ import { createPageMetadata } from '@/lib/metadata';
 export const metadata: Metadata = createPageMetadata({
   title: 'Resume',
   description:
-    "Michael D'Angelo's Resume. OpenAI, Promptfoo, Smile ID, Arthena, Matroid, Stanford ICME, YC alum.",
+    'Maaz Yousuf - AI & Automation Engineer | Full-Stack Developer. 8+ years experience. ICPC Gold Medalist, Google Certified, Co-founder of $1M+ AI SaaS startup.',
   path: '/resume/',
 });
 
@@ -27,12 +27,12 @@ export default function ResumePage() {
         <header className="resume-header">
           <h1 className="resume-title">Resume</h1>
           <p className="resume-summary">
-            Engineering leader with 15+ years building products across AI,
-            security, and infrastructure. Currently Member of the Technical
-            Staff at OpenAI, where I work on Promptfoo and agent security.
-            Previously co-founded Promptfoo, built it into an AI security
-            platform, and sold it to OpenAI. Stanford MS, YC alum, previously VP
-            Engineering.
+            AI & Automation Engineer and Full-Stack Developer with 8+ years
+            building production-ready AI agents, chatbots, RAG-based systems,
+            and SaaS solutions. ICPC Gold Medalist, Google Certified Data
+            Analyst, and co-founder of an AI-driven SaaS startup valued at $1M+.
+            Trusted by Fortune 500 companies, Swiss banks, and growth-stage
+            startups across FinTech, HealthTech, Retail, and Education.
           </p>
         </header>
 
